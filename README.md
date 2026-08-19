@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # WeatherNow - Modern Weather Application
 
 A complete, responsive, modern Weather Application built with **React.js**, **Vite**, and **Material UI (MUI)**. The application provides real-time global weather tracking, atmospheric metrics, dynamic condition themes, persistent search history, and light/dark theme modes.
@@ -184,3 +185,6 @@ Use the following credentials on the `/login` page:
 5. **Logout**:
    - Click "Logout" -> session cleared, redirects to `/login` with success snackbar notification.
    - Direct access to `/dashboard` while logged out redirects back to `/login`.
+=======
+# Weather-App
+>>>>>>> b5c0f911bad4fde549a90507e1d6a8ed482211fe
